@@ -1,0 +1,26 @@
+{
+  "name": "carrosseis-com-claude",
+  "version": "1.0.0",
+  "description": "Carrosséis de Instagram no estilo revista, escritos e montados pelo Claude Code.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "render": "node render.mjs",
+    "exemplo": "node render.mjs carrosseis/exemplo.json",
+    "estudio": "remotion studio src/index.ts"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.543",
+    "@remotion/cli": "4.0.543",
+    "@remotion/google-fonts": "4.0.543",
+    "@remotion/renderer": "4.0.543",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.543"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}

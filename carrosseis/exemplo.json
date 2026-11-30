@@ -1,0 +1,215 @@
+{
+  "id": "exemplo",
+  "composicao": "Revista",
+  "serie": "Revista",
+  "legenda": "Você não precisa virar programador pra usar IA no trabalho. Precisa de um começo simples.\n\nSeparei 21 checks em 3 fases: o primeiro passo, a rotina e o cuidado. Dá pra começar hoje, com a IA que você já usa.\n\nSalva pra aplicar na semana.\n\nComenta QUERO que eu te mando o material no direct.\n\n#inteligenciaartificial #ia #produtividade #chatgpt #gestordeia",
+  "slides": [
+    {
+      "tipo": "capa",
+      "data": "NOV 2026",
+      "arroba": "@SEUARROBA",
+      "cargo": "SEU CARGO",
+      "linha": "como começar a usar",
+      "sigla": "IA",
+      "destaque": [
+        "no seu",
+        "trabalho"
+      ],
+      "rodape": [
+        "21 checks",
+        "3 fases",
+        "comece hoje"
+      ],
+      "foto": "fotos/exemplo-capa.png",
+      "caixa": {
+        "w": 1122,
+        "x": -21,
+        "y": 330
+      }
+    },
+    {
+      "tipo": "grade",
+      "data": "NOV 2026",
+      "arroba": "@SEUARROBA",
+      "cargo": "SEU CARGO",
+      "titulo": "Começo",
+      "destaque": "na prática",
+      "parte": 1,
+      "partes": 3,
+      "itens": [
+        {
+          "n": 1,
+          "texto": "Liste as tarefas que você repete",
+          "cartao": {
+            "nome": "rotina.txt",
+            "linhas": [
+              "toda semana:",
+              "responder cliente",
+              "montar proposta",
+              "fazer relatório"
+            ]
+          }
+        },
+        {
+          "n": 2,
+          "texto": "Escolha uma só pra começar",
+          "objeto": "objetos/chave.png"
+        },
+        {
+          "n": 3,
+          "texto": "Use uma IA só no primeiro mês",
+          "objeto": "objetos/chave-de-fenda.png"
+        },
+        {
+          "n": 4,
+          "texto": "Conte quem você é e o que faz",
+          "objeto": "objetos/cracha.png"
+        },
+        {
+          "n": 5,
+          "texto": "Peça como pediria a um estagiário",
+          "objeto": "objetos/megafone.png"
+        },
+        {
+          "n": 6,
+          "texto": "Mostre um exemplo do que quer",
+          "objeto": "objetos/carimbo.png"
+        },
+        {
+          "n": 7,
+          "texto": "Mande ela te perguntar antes",
+          "objeto": "objetos/sino.png"
+        }
+      ]
+    },
+    {
+      "tipo": "grade",
+      "data": "NOV 2026",
+      "arroba": "@SEUARROBA",
+      "cargo": "SEU CARGO",
+      "titulo": "Rotina",
+      "destaque": "na prática",
+      "parte": 2,
+      "partes": 3,
+      "itens": [
+        {
+          "n": 8,
+          "texto": "Guarde o pedido que deu certo",
+          "cartao": {
+            "nome": "pedidos.txt",
+            "linhas": [
+              "proposta comercial",
+              "resposta a cliente",
+              "resumo de reunião"
+            ]
+          }
+        },
+        {
+          "n": 9,
+          "texto": "Separe 15 minutos por dia pra testar",
+          "objeto": "objetos/ampulheta.png"
+        },
+        {
+          "n": 10,
+          "texto": "Comece por e‑mail e proposta",
+          "objeto": "objetos/envelope.png"
+        },
+        {
+          "n": 11,
+          "texto": "Mande o arquivo em vez de explicar",
+          "objeto": "objetos/clipe.png"
+        },
+        {
+          "n": 12,
+          "texto": "Peça 3 versões e escolha uma",
+          "objeto": "objetos/dados.png"
+        },
+        {
+          "n": 13,
+          "texto": "Diga o que ficou ruim e peça de novo",
+          "objeto": "objetos/borracha.png"
+        },
+        {
+          "n": 14,
+          "texto": "Anote o tempo que você ganhou",
+          "objeto": "objetos/cofrinho.png"
+        }
+      ]
+    },
+    {
+      "tipo": "grade",
+      "data": "NOV 2026",
+      "arroba": "@SEUARROBA",
+      "cargo": "SEU CARGO",
+      "titulo": "Cuidado",
+      "destaque": "na prática",
+      "parte": 3,
+      "partes": 3,
+      "itens": [
+        {
+          "n": 15,
+          "texto": "Confira número, nome e data",
+          "objeto": "objetos/lupa.png"
+        },
+        {
+          "n": 16,
+          "texto": "Senha e dado de cliente ficam fora",
+          "objeto": "objetos/cadeado.png"
+        },
+        {
+          "n": 17,
+          "texto": "Releia antes de enviar",
+          "objeto": "objetos/oculos.png"
+        },
+        {
+          "n": 18,
+          "texto": "Ela erra com confiança: desconfie",
+          "objeto": "objetos/cone.png"
+        },
+        {
+          "n": 19,
+          "texto": "Decisão importante é sua",
+          "objeto": "objetos/martelo.png"
+        },
+        {
+          "n": 20,
+          "texto": "Escreva as regras da casa",
+          "cartao": {
+            "nome": "regras.txt",
+            "linhas": [
+              "o que ela pode",
+              "o que não pode",
+              "quem confere"
+            ]
+          }
+        },
+        {
+          "n": 21,
+          "texto": "Ensine um colega a usar",
+          "objeto": "objetos/medalha.png"
+        }
+      ]
+    },
+    {
+      "tipo": "fecho",
+      "esquerda": [
+        "EU SOU",
+        "Seu Nome"
+      ],
+      "direita": [
+        "SEU",
+        "cargo"
+      ],
+      "chamada": "comente",
+      "palavra": "QUERO",
+      "corpo": "e receba no direct o material completo, de graça.",
+      "foto": "fotos/exemplo-fecho.png",
+      "caixa": {
+        "w": 1122,
+        "x": -21,
+        "y": 420
+      },
+      "rodape": "salve e mande pro amigo que também usa IA"
+    }
+  ]
+}
